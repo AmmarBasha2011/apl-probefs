@@ -1,0 +1,20 @@
+{
+  "name": "probefs",
+  "package": "probefs",
+  "version": "1.0.0",
+  "title": "مكتبة probefs — مكتبة probefs للغة APL للغة APL",
+  "description": "مكتبة probefs للغة APL. كلمات عربية للغة APL تلف حزمة probefs.",
+  "entry": "probefs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "probefs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "probefs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-probefs"
+}
